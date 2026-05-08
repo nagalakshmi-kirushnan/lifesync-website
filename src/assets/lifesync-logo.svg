@@ -1,0 +1,103 @@
+<svg width="1254" height="1254" viewBox="0 0 1254 1254" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(475 360) rotate(52) scale(620)">
+      <stop stop-color="#1b083b"/>
+      <stop offset="1" stop-color="#030416" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 500) rotate(132) scale(540)">
+      <stop stop-color="#3b073a" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#030416" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lifeGradient" x1="370" y1="300" x2="910" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b94cff"/>
+      <stop offset="0.28" stop-color="#6f35ff"/>
+      <stop offset="0.68" stop-color="#ea22d4"/>
+      <stop offset="1" stop-color="#ff76aa"/>
+    </linearGradient>
+    <linearGradient id="textGradient" x1="585" y1="670" x2="980" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9c47ff"/>
+      <stop offset="0.52" stop-color="#d53df4"/>
+      <stop offset="1" stop-color="#ff2aa3"/>
+    </linearGradient>
+    <linearGradient id="iconGradient" x1="190" y1="920" x2="1070" y2="1020" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#783bff"/>
+      <stop offset="0.5" stop-color="#b544ff"/>
+      <stop offset="1" stop-color="#ff5bb1"/>
+    </linearGradient>
+    <filter id="softGlow" x="314" y="252" width="640" height="420" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45 0 0 0 0 0.1 0 0 0 0 0.95 0 0 0 0.72 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="dropShadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1254" height="1254" fill="#030416"/>
+  <rect width="1254" height="1254" fill="url(#bgGlowA)"/>
+  <rect width="1254" height="1254" fill="url(#bgGlowB)"/>
+
+  <g filter="url(#softGlow)">
+    <path d="M418 307V456C418 522 462 551 522 551C591 551 626 504 644 452" stroke="url(#lifeGradient)" stroke-width="64" stroke-linecap="round"/>
+    <path d="M634 450C649 380 699 319 766 319H874" stroke="url(#lifeGradient)" stroke-width="60" stroke-linecap="round"/>
+    <path d="M735 420C820 459 839 490 829 538C817 594 777 608 704 608H623" stroke="url(#lifeGradient)" stroke-width="54" stroke-linecap="round"/>
+    <circle cx="598" cy="458" r="10" fill="#bb4cff"/>
+    <circle cx="637" cy="458" r="10" fill="#c44eff"/>
+    <circle cx="676" cy="458" r="10" fill="#d850ff"/>
+  </g>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="400">
+    <text x="292" y="790" fill="#ffffff" font-size="126" letter-spacing="0">Life</text>
+    <text x="592" y="790" fill="url(#textGradient)" font-size="126" letter-spacing="0">Sync</text>
+  </g>
+
+  <g>
+    <line x1="300" y1="852" x2="383" y2="852" stroke="#b94cff" stroke-width="4" stroke-linecap="round"/>
+    <line x1="899" y1="852" x2="980" y2="852" stroke="#ff5bb1" stroke-width="4" stroke-linecap="round"/>
+    <text x="413" y="863" fill="#bfc0ce" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="12">TWO LIVES. ONE SYNC.</text>
+  </g>
+
+  <g stroke="url(#iconGradient)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.96">
+    <path d="M306 1028C279 1021 261 1000 261 972C261 937 288 911 322 911C357 911 382 936 384 970"/>
+    <circle cx="307" cy="955" r="14"/>
+    <circle cx="343" cy="955" r="14"/>
+    <path d="M280 1006V990C280 978 289 969 302 969H312C325 969 334 978 334 990V1006"/>
+    <path d="M323 1006V990C323 978 332 969 345 969H354C367 969 376 978 376 990V1006"/>
+
+    <path d="M531 972C531 934 561 905 599 905C615 905 629 910 640 919"/>
+    <path d="M616 942C611 938 604 936 596 936C576 936 560 952 560 972C560 992 576 1008 596 1008C616 1008 632 992 632 972"/>
+    <path d="M599 972L659 912"/>
+    <path d="M649 893L661 912L680 918L657 941L638 935L632 916L649 893Z"/>
+
+    <rect x="709" y="921" width="96" height="82" rx="14"/>
+    <path d="M733 905V937"/>
+    <path d="M779 905V937"/>
+    <path d="M727 957H788"/>
+    <path d="M733 981H744"/>
+    <path d="M757 981H768"/>
+    <path d="M782 981H793"/>
+
+    <path d="M973 999V962"/>
+    <path d="M1001 999V933"/>
+    <path d="M1029 999V950"/>
+    <path d="M957 976L995 938L1026 954L1060 914"/>
+    <circle cx="1060" cy="914" r="5"/>
+    <path d="M959 999H1068"/>
+  </g>
+
+  <g fill="#c9c7d7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="8">
+    <text x="190" y="1110">CONNECT</text>
+    <text x="464" y="1110">FOCUS</text>
+    <text x="722" y="1110">PLAN</text>
+    <text x="970" y="1110">GROW</text>
+  </g>
+
+  <g stroke="url(#iconGradient)" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <line x1="392" y1="995" x2="392" y2="1026"/>
+    <line x1="636" y1="995" x2="636" y2="1026"/>
+    <line x1="888" y1="995" x2="888" y2="1026"/>
+  </g>
+</svg>
